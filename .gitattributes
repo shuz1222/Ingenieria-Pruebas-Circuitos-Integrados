@@ -1,0 +1,6 @@
+# Archivos binarios de LabVIEW: git no debe modificarlos
+*.vi binary
+*.ctl binary
+*.vit binary
+*.lvlib binary
+*.png binary

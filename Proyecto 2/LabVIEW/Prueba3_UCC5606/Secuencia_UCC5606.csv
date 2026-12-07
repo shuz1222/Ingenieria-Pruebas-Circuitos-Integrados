@@ -1,0 +1,14 @@
+Paso,Descripcion,V_DISC,R_DISC,V_LINEAS,Medicion,Min,Max,Unidad,Bin_falla
+1,Desconectado - corriente TRMPWR,0,0,ABIERTAS,I_TRMPWR,0,5,uA,2
+2,Desconectado - fuga de lineas,0,0,0.2,I_LINEA,-400,400,nA,2
+3,110 Ohm - voltaje del regulador REG,TRMPWR,0,ABIERTAS,V_REG,2.5,3.0,V,4
+4,110 Ohm - voltaje de linea en vacio,TRMPWR,0,ABIERTAS,V_LINEA,2.5,3.0,V,3
+5,110 Ohm - corriente TRMPWR sin carga,TRMPWR,0,ABIERTAS,I_TRMPWR,0,2,mA,4
+6,110 Ohm - corriente de linea a 0.2 V,TRMPWR,0,0.2,I_LINEA,-24,-21,mA,3
+7,110 Ohm - corriente TRMPWR con lineas a 0.2 V,TRMPWR,0,0.2,I_TRMPWR,0,218,mA,4
+8,110 Ohm - impedancia de terminacion,TRMPWR,0,0.2,Z_LINEA,102.3,117.7,Ohm,3
+9,2.5 kOhm - corriente de linea a 0.2 V,TRMPWR,100000,0.2,I_LINEA,-1.4,-0.7,mA,3
+10,2.5 kOhm - impedancia de terminacion,TRMPWR,100000,0.2,Z_LINEA,2.0,3.0,kOhm,3
+11,Umbral - DISCNCT a 0.8 V debe desconectar,0.8,0,0.2,I_LINEA,-400,400,nA,2
+12,Umbral - DISCNCT a 2.0 V debe conectar,2.0,0,0.2,I_LINEA,-24,-21,mA,2
+13,Corriente de entrada DISCNCT a 3.3 V,3.3,0,ABIERTAS,I_DISC,0,50,uA,2

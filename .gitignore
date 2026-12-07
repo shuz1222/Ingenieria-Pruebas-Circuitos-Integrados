@@ -1,0 +1,42 @@
+# Lista blanca: todo se ignora salvo los archivos de entrega de cada proyecto.
+/*
+!/.gitignore
+!/README.md
+!/.gitattributes
+!/Proyecto 1/
+!/Proyecto 2/
+!/Proyecto 3/
+!/Proyecto Final/
+
+# Proyecto 1 y Proyecto Final: pendientes
+/Proyecto 1/*
+!/Proyecto 1/.gitkeep
+/Proyecto Final/*
+!/Proyecto Final/.gitkeep
+
+# Proyecto 2: solo el proyecto de LabVIEW
+/Proyecto 2/*
+!/Proyecto 2/LabVIEW/
+
+# Proyecto 3: proyecto de LabVIEW y diagrama de flujo de la parte (a)
+/Proyecto 3/*
+!/Proyecto 3/Partes_b_c_LabVIEW/
+/Proyecto 3/Partes_b_c_LabVIEW/*
+!/Proyecto 3/Partes_b_c_LabVIEW/LabVIEW/
+!/Proyecto 3/Parte_a_Algoritmo/
+/Proyecto 3/Parte_a_Algoritmo/*
+!/Proyecto 3/Parte_a_Algoritmo/diagrama_flujo_march_c_menos.png
+!/Proyecto 3/Parte_a_Algoritmo/diagrama_flujo_march_c_menos.svg
+
+# Archivos locales de LabVIEW (se regeneran al abrir el proyecto)
+*.aliases
+*.lvlps
+*.UserState/
+
+# Datalogs generados al ejecutar las pruebas
+datalog_*.csv
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
